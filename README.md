@@ -4,7 +4,7 @@
 
 ### Full-stack developer · React, TypeScript, Spring Boot, AI integration
 
-[![Live](https://img.shields.io/badge/Live-anas--portfolio--front.onrender.com-7c5cff?style=for-the-badge)](https://anas-portfolio-front.onrender.com)
+[![Live](https://img.shields.io/badge/Live-View%20Portfolio-7c5cff?style=for-the-badge)](https://anas-tahi.github.io/anas-portfolio)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anas%20Tahir-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-tahir-59540b294/)
 [![GitHub](https://img.shields.io/badge/GitHub-anas--tahi-181717?style=for-the-badge&logo=github)](https://github.com/anas-tahi)
 
@@ -51,13 +51,9 @@ cd anas-portfolio
 
 Open `index.html` in a browser. That is all.
 
-## Deploy on Render
+## Deploy
 
-1. Render dashboard, New, Static Site
-2. Select this repo, branch `main`
-3. Leave Build Command empty
-4. Publish Directory: `.`
-5. Create Static Site
+Hosted on GitHub Pages from the `main` branch, root folder. Push to `main` and the site updates in about a minute.
 
 ## Contact
 
